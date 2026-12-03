@@ -39,8 +39,6 @@ py -3 -m venv venv
 .\venv\Scripts\python.exe main.py
 ```
 
-Windows no fue validado en las pruebas de rendimiento.
-
 ## Controles predeterminados
 
 | Acción | Tecla |
