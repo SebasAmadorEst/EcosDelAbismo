@@ -32,7 +32,3 @@
 ## Criterios de mantenimiento
 
 Se mantienen las redefiniciones y alias históricos, pues varias funciones actuales delegan en implementaciones anteriores. No eliminar recursos ni funciones por su nombre de versión sin comprobar sus dependencias. `TEST_ALL_SKILLS` permanece desactivado. Los nombres de recursos se conservan para evitar romper referencias.
-
-## Validación de esta revisión
-
-Se compiló cada archivo Python y se comparó su árbol sintáctico con el original, ignorando docstrings y la corrección del título de ventana. No se ejecutó Pygame en este entorno.
