@@ -75,7 +75,7 @@ requirements.txt Dependencias
 ## Documentación y validación
 
 - [Game Design Document](docs/Ecos_del_Abismo_GDD_Entrega_Final.pdf)
-- [Informe de pruebas y actualización de récords](docs/Ecos_del_Abismo_Informe_Pruebas.pdf)
+- [Informe de pruebas y validación](docs/Ecos_del_Abismo_Informe_Pruebas.pdf)
 - [Guía técnica](docs/GUIA_TECNICA.md)
 - [Pruebas](tests/README.md)
 
