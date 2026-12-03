@@ -1,0 +1,16 @@
+{
+    "Sistema": "Linux-7.0.0-43-generic-x86_64-desconocido-with-glibc2.43",
+    "Python": "3.14.4",
+    "Pygame": "2.5.8",
+    "Duracion_segundos": 326.65,
+    "Fotogramas_medidos": 19905,
+    "Primera_imagen_segundos": 1.061,
+    "RAM_maxima_MiB": 397.16,
+    "CPU_promedio_porcentaje": 74.2,
+    "FPS_promedio": 61.14,
+    "FPS_minimo": 2.94,
+    "FPS_maximo": 197.24,
+    "Tiempo_frame_promedio_ms": 16.36,
+    "Tiempo_frame_mediano_ms": 16.18,
+    "Frames_superiores_33ms": 26
+}

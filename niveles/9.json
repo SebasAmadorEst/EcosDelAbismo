@@ -1,0 +1,70 @@
+{
+  "id": 9,
+  "name": "Cripta del corazón",
+  "zone": 2,
+  "map": [
+    16,
+    0
+  ],
+  "platforms": [
+    [
+      0,
+      650,
+      160,
+      24
+    ],
+    [
+      295,
+      565,
+      105,
+      20
+    ],
+    [
+      565,
+      515,
+      105,
+      20
+    ],
+    [
+      835,
+      580,
+      105,
+      20
+    ],
+    [
+      1120,
+      650,
+      160,
+      24
+    ]
+  ],
+  "exits": {
+    "left": 17,
+    "right": 18
+  },
+  "enemies": [
+    [
+      "fly",
+      640,
+      430
+    ],
+    [
+      "fly",
+      409,
+      352
+    ],
+    [
+      "fly",
+      921,
+      352
+    ]
+  ],
+  "shrine": false,
+  "ability": null,
+  "secret": false,
+  "width": 1280,
+  "height": 720,
+  "doors": [],
+  "spikes": [],
+  "abyss": true
+}

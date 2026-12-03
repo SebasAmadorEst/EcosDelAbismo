@@ -1,0 +1,45 @@
+{
+  "id": 10,
+  "name": "Trono del vacío",
+  "zone": 2,
+  "map": [
+    18,
+    0
+  ],
+  "platforms": [
+    [
+      0,
+      470,
+      960,
+      90
+    ],
+    [
+      100,
+      350,
+      130,
+      22
+    ],
+    [
+      730,
+      350,
+      130,
+      22
+    ]
+  ],
+  "exits": {
+    "left": 18
+  },
+  "enemies": [
+    [
+      "boss",
+      650,
+      410
+    ]
+  ],
+  "shrine": false,
+  "ability": null,
+  "secret": false,
+  "width": 960,
+  "height": 540,
+  "doors": []
+}

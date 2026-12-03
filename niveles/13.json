@@ -1,0 +1,61 @@
+{
+  "id": 13,
+  "name": "Puente de los penitentes",
+  "zone": 0,
+  "map": [
+    4,
+    0
+  ],
+  "width": 960,
+  "height": 540,
+  "exits": {
+    "left": 1,
+    "right": 2
+  },
+  "doors": [],
+  "shrine": false,
+  "ability": null,
+  "secret": false,
+  "platforms": [
+    [
+      0,
+      470,
+      230,
+      70
+    ],
+    [
+      730,
+      470,
+      230,
+      70
+    ]
+  ],
+  "spikes": [],
+  "enemies": [],
+  "pogo_air": [
+    [
+      300,
+      425,
+      44,
+      26
+    ],
+    [
+      425,
+      425,
+      44,
+      26
+    ],
+    [
+      550,
+      425,
+      44,
+      26
+    ],
+    [
+      675,
+      425,
+      44,
+      26
+    ]
+  ]
+}

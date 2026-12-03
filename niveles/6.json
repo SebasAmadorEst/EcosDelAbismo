@@ -1,0 +1,46 @@
+{
+  "id": 6,
+  "name": "Cámara de la Matriarca",
+  "zone": 1,
+  "map": [
+    10,
+    0
+  ],
+  "platforms": [
+    [
+      0,
+      470,
+      960,
+      90
+    ],
+    [
+      100,
+      350,
+      130,
+      22
+    ],
+    [
+      730,
+      350,
+      130,
+      22
+    ]
+  ],
+  "exits": {
+    "left": 15,
+    "right": 7
+  },
+  "enemies": [
+    [
+      "boss",
+      650,
+      410
+    ]
+  ],
+  "shrine": false,
+  "ability": null,
+  "secret": false,
+  "width": 960,
+  "height": 540,
+  "doors": []
+}

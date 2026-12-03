@@ -1,0 +1,35 @@
+test_inside (__main__.Collision.test_inside) ... ok
+test_overlap (__main__.Collision.test_overlap) ... ok
+test_separate (__main__.Collision.test_separate) ... ok
+test_symmetry (__main__.Collision.test_symmetry) ... ok
+test_touch (__main__.Collision.test_touch) ... ok
+test_exit_targets (__main__.Project.test_exit_targets) ... ok
+test_literal_assets (__main__.Project.test_literal_assets) ... ok
+test_music (__main__.Project.test_music) ... ok
+test_normal_progression (__main__.Project.test_normal_progression) ... ok
+test_platforms (__main__.Project.test_platforms) ... ok
+test_png_integrity (__main__.Project.test_png_integrity) ... ok
+test_reachability (__main__.Project.test_reachability) ... ok
+test_reciprocal (__main__.Project.test_reciprocal) ... ok
+test_records (__main__.Project.test_records) ... ok
+test_room_ids (__main__.Project.test_room_ids) ... ok
+test_syntax (__main__.Project.test_syntax) ... ok
+test_world_images (__main__.Project.test_world_images) ... ok
+test_bresenham_clip (__main__.Raster.test_bresenham_clip) ... ok
+test_bresenham_diagonal (__main__.Raster.test_bresenham_diagonal) ... ok
+test_bresenham_horizontal (__main__.Raster.test_bresenham_horizontal) ... ok
+test_bresenham_vertical (__main__.Raster.test_bresenham_vertical) ... ok
+test_circle_clip (__main__.Raster.test_circle_clip) ... ok
+test_circle_symmetry (__main__.Raster.test_circle_symmetry) ... ok
+test_circle_zero (__main__.Raster.test_circle_zero) ... ok
+test_dda_clip (__main__.Raster.test_dda_clip) ... ok
+test_dda_horizontal (__main__.Raster.test_dda_horizontal) ... ok
+test_dda_inverse (__main__.Raster.test_dda_inverse) ... ok
+test_dda_oblique (__main__.Raster.test_dda_oblique) ... ok
+test_point (__main__.Raster.test_point) ... ok
+test_width (__main__.Raster.test_width) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.461s
+
+OK

@@ -1,0 +1,50 @@
+{
+  "id": 4,
+  "name": "Biblioteca de cristal",
+  "zone": 1,
+  "map": [
+    6,
+    0
+  ],
+  "platforms": [
+    [
+      0,
+      650,
+      560,
+      58
+    ],
+    [
+      661,
+      650,
+      619,
+      58
+    ]
+  ],
+  "exits": {
+    "left": 2,
+    "right": 14
+  },
+  "enemies": [
+    [
+      "crawler",
+      280,
+      618
+    ],
+    [
+      "crawler",
+      970,
+      618
+    ],
+    [
+      "crawler",
+      409,
+      618
+    ]
+  ],
+  "shrine": false,
+  "ability": null,
+  "secret": false,
+  "width": 1280,
+  "height": 720,
+  "doors": []
+}

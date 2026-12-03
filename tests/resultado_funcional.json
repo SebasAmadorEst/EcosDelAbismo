@@ -1,0 +1,194 @@
+{
+  "Instalación e interfaz": [
+    {
+      "caso": "Inicio del videojuego",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Menú principal",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Selección de partidas",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Configuración de sonido",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Pantalla completa",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Menú de pausa",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Pantalla de récords",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Regreso mediante ESC",
+      "estado": "Aprobado"
+    }
+  ],
+  "Movimiento y física": [
+    {
+      "caso": "Desplazamiento horizontal",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Salto y gravedad",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Colisiones con plataformas",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Caída al vacío y reaparición",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Seguimiento de la cámara",
+      "estado": "Aprobado"
+    }
+  ],
+  "Combate y habilidades": [
+    {
+      "caso": "Ataque frontal",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Ataque hacia arriba",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Ataque hacia abajo",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Pogo",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Parry",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Curación",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Dash",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Doble salto",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Escudo",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Recepción de daño y pérdida de vida",
+      "estado": "Aprobado"
+    }
+  ],
+  "Enemigos y guardianes": [
+    {
+      "caso": "Enemigos de la zona 1",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Enemigos de la zona 2",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Enemigos de la zona 3",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Combate contra el Vigía",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Combate contra la Matriarca",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Combate contra el jefe final",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Desbloqueo progresivo de habilidades",
+      "estado": "Aprobado"
+    }
+  ],
+  "Exploración y persistencia": [
+    {
+      "caso": "Tutorial interactivo",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Transiciones entre habitaciones",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Mapa del videojuego",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Guardado de partida",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Carga de partida",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Registro de tiempos y récords",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Restricciones de acceso por habilidades",
+      "estado": "Aprobado"
+    }
+  ],
+  "Apartado audiovisual y finalización": [
+    {
+      "caso": "Animaciones del protagonista",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Animaciones de enemigos y jefes",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Fondos y escenarios",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Música y control de volumen",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Indicadores de vida",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Efectos visuales de habilidades",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Pantalla El Abismo Liberado",
+      "estado": "Aprobado"
+    },
+    {
+      "caso": "Créditos finales",
+      "estado": "Aprobado"
+    }
+  ]
+}

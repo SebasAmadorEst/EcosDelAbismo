@@ -1,0 +1,45 @@
+test_inside (test_proyecto.Collision.test_inside) ... ok
+test_overlap (test_proyecto.Collision.test_overlap) ... ok
+test_separate (test_proyecto.Collision.test_separate) ... ok
+test_symmetry (test_proyecto.Collision.test_symmetry) ... ok
+test_touch (test_proyecto.Collision.test_touch) ... ok
+test_exit_targets (test_proyecto.Project.test_exit_targets) ... ok
+test_literal_assets (test_proyecto.Project.test_literal_assets) ... ok
+test_music (test_proyecto.Project.test_music) ... ok
+test_normal_progression (test_proyecto.Project.test_normal_progression) ... ok
+test_platforms (test_proyecto.Project.test_platforms) ... ok
+test_png_integrity (test_proyecto.Project.test_png_integrity) ... ok
+test_reachability (test_proyecto.Project.test_reachability) ... ok
+test_reciprocal (test_proyecto.Project.test_reciprocal) ... ok
+test_records (test_proyecto.Project.test_records) ... ok
+test_room_ids (test_proyecto.Project.test_room_ids) ... ok
+test_syntax (test_proyecto.Project.test_syntax) ... ok
+test_world_images (test_proyecto.Project.test_world_images) ... ok
+test_bresenham_clip (test_proyecto.Raster.test_bresenham_clip) ... ok
+test_bresenham_diagonal (test_proyecto.Raster.test_bresenham_diagonal) ... ok
+test_bresenham_horizontal (test_proyecto.Raster.test_bresenham_horizontal) ... ok
+test_bresenham_vertical (test_proyecto.Raster.test_bresenham_vertical) ... ok
+test_circle_clip (test_proyecto.Raster.test_circle_clip) ... ok
+test_circle_symmetry (test_proyecto.Raster.test_circle_symmetry) ... ok
+test_circle_zero (test_proyecto.Raster.test_circle_zero) ... ok
+test_dda_clip (test_proyecto.Raster.test_dda_clip) ... ok
+test_dda_horizontal (test_proyecto.Raster.test_dda_horizontal) ... ok
+test_dda_inverse (test_proyecto.Raster.test_dda_inverse) ... ok
+test_dda_oblique (test_proyecto.Raster.test_dda_oblique) ... ok
+test_point (test_proyecto.Raster.test_point) ... ok
+test_width (test_proyecto.Raster.test_width) ... ok
+test_failed_replace (test_records.Records.test_failed_replace) ... ok
+test_idempotent (test_records.Records.test_idempotent) ... ok
+test_incomplete (test_records.Records.test_incomplete) ... ok
+test_invalid (test_records.Records.test_invalid) ... ok
+test_recovery (test_records.Records.test_recovery) ... ok
+test_restart (test_records.Records.test_restart) ... ok
+test_snapshot (test_records.Records.test_snapshot) ... ok
+test_test_mode_snapshot (test_records.Records.test_test_mode_snapshot) ... ok
+test_top_ten (test_records.Records.test_top_ten) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 0.252s
+
+OK
+pygame-ce 2.5.8 (SDL 2.32.10, Python 3.14.4)

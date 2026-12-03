@@ -1,0 +1,2 @@
+# Versión 53
+16 fondos independientes asignados a habitaciones comunes; salas de jefe sin cambios. Tres ilustraciones de arquitectura azul se adaptaron a carmesí para completar la tercera región, debido a que solo había cuatro fondos rojos nuevos disponibles. Una ilustración adicional queda como alternativa de biblioteca. Los archivos conservan su resolución de origen y se ajustan proporcionalmente al cargar. Sellos y proyectiles del jefe final usan el fotograma completo durante toda su existencia, evitando saltos entre fotogramas de diferente cobertura.

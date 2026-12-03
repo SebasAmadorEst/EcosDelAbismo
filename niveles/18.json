@@ -1,0 +1,56 @@
+{
+  "id": 18,
+  "name": "Antesala del trono",
+  "zone": 2,
+  "map": [
+    17,
+    0
+  ],
+  "width": 960,
+  "height": 540,
+  "exits": {
+    "left": 9,
+    "right": 10
+  },
+  "doors": [],
+  "shrine": false,
+  "ability": null,
+  "secret": false,
+  "platforms": [
+    [
+      0,
+      470,
+      300,
+      70
+    ],
+    [
+      400,
+      470,
+      200,
+      70
+    ],
+    [
+      700,
+      470,
+      260,
+      70
+    ]
+  ],
+  "enemies": [
+    [
+      "crawler",
+      470,
+      438
+    ],
+    [
+      "fly",
+      600,
+      250
+    ],
+    [
+      "fly",
+      307,
+      264
+    ]
+  ]
+}
